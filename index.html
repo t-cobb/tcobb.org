@@ -256,7 +256,7 @@
     <p class="story">Nine to five, I lead product strategy at IA Collaborative, an innovation consultancy designing solutions to industry leaders’ most complex challenges. Two recent projects: an AI Workbench for a Fortune 100 pharma company’s brand teams, and a digital front-door for international patients at the world’s leading cancer center.</p>
     <p class="story">I also co-founded General Purpose, a technology studio using frontier intelligence to shape our collective future. We build tools like <a class="ext" href="https://www.generalpurpose.io/map" target="_blank" rel="noopener noreferrer">Glottomap</a>, which crowd-sources benchmarks for low-resource languages, and Canopy, a no-code machine-learning pipeline for tagging and classification of camera-trap imagery.</p>
     <p class="story">In the past, I served as an entrepreneur-in-residence at a blockchain venture studio, a product manager at a healthcare startup, and a founder of an activist <a class="ext" href="https://www.outsideonline.com/outdoor-gear/camping/5-innovative-small-brands-we-found-outdoor-retailer/" target="_blank" rel="noopener noreferrer">brand</a> in the outdoor industry. I studied design engineering at Harvard, and cultural anthropology at Colorado College.</p>
-    <p class="story">Home is Jackson, Wyoming, where I hold an elected position on the board of directors of the <a class="ext" href="https://fcwid.org" target="_blank" rel="noopener noreferrer">FCWID</a>, part of the Teton Conservation District. Outside of work, I float on rivers (I’ve rafted through the Grand Canyon nine times) and re-center at silent meditation retreats. I live for wild places and inspired people.</p>
+    <p class="story">Home is Jackson, Wyoming, where I’m an elected official on the board of directors of the <a class="ext" href="https://fcwid.org" target="_blank" rel="noopener noreferrer">FCWID</a>, part of the Teton Conservation District. Outside of work, I float on rivers (I’ve rafted through the Grand Canyon nine times) and re-center at silent meditation retreats. I live for wild places and inspired people.</p>
     <p class="story">If you’d like to talk, get in touch: tcobb@hey.com</p>
     <p class="story">* A period of transformation: a new ambition for what your organization can do for the people it serves, and the conviction that this technological moment is how you get there.</p>
   </div>
@@ -354,14 +354,16 @@
         { hook:"Home", children:[] },
         " is Jackson, Wyoming.",
         { gate:["Home"], children:[
-          " I hold an elected position on the board of directors of the ",
-          { hook:"FCWID", name:true, href:"https://fcwid.org", punct:".", children:[
+          " I’m an elected ",
+          { hook:"official", punct:".", children:[
+            " on the board of directors of the ",
+            { ext:"FCWID", href:"https://fcwid.org" },
             ", part of the Teton Conservation District."
           ]},
           " Outside of work, I float on ",
           { hook:"rivers", children:[ " (I’ve rafted through the Grand Canyon nine times)" ]},
           " and re-center at silent meditation retreats.",
-          { gate:["FCWID","rivers"], children:[
+          { gate:["official","rivers"], children:[
             " I live for wild places and ",
             { hook:"inspired", revealEl:".contact", children:[] },
             " people."
