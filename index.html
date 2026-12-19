@@ -354,16 +354,14 @@
         { hook:"Home", children:[] },
         " is Jackson, Wyoming.",
         { gate:["Home"], children:[
-          " I hold an ",
-          { hook:"elected", punct:".", children:[
-            " position on the board of directors of the ",
-            { ext:"FCWID", href:"https://fcwid.org" },
+          " I hold an elected position on the board of directors of the ",
+          { hook:"FCWID", name:true, href:"https://fcwid.org", punct:".", children:[
             ", part of the Teton Conservation District."
           ]},
           " Outside of work, I float on ",
           { hook:"rivers", children:[ " (I’ve rafted through the Grand Canyon nine times)" ]},
           " and re-center at silent meditation retreats.",
-          { gate:["elected","rivers"], children:[
+          { gate:["FCWID","rivers"], children:[
             " I live for wild places and ",
             { hook:"inspired", revealEl:".contact", children:[] },
             " people."
